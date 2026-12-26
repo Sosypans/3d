@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-studio-bg: #181a1e;
+  --color-studio-panel: #1d2026;
+  --color-studio-surface: #242830;
+  --color-studio-elevated: #2c313b;
+  --color-studio-hover: #343a46;
+  --color-studio-border: #2e333d;
+  --color-studio-border-strong: #3d4452;
+  --color-studio-text: #e6e9ef;
+  --color-studio-muted: #98a1b2;
+  --color-studio-subtle: #6e7787;
+  --color-studio-accent: #e67e22;
+  --color-studio-accent-hover: #f39c12;
+  --color-studio-accent-dim: rgba(230, 126, 34, 0.16);
+  --color-studio-info: #4f9cf9;
+  --color-studio-success: #3fb97a;
+  --color-studio-warning: #e5a93c;
+  --color-studio-danger: #e25c5c;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #181a1e;
+    color: #e6e9ef;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button,
+  select,
+  input {
+    font-family: inherit;
+  }
+
+  *:focus-visible {
+    outline: 1.5px solid #e67e22;
+    outline-offset: 1px;
+  }
+}
+
+/* Custom subtle studio scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #353b47;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #485061;
+}
+
+/* Clean custom range sliders matching Blender/Maya precision tools */
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 2px;
+  background: #2f3542;
+  outline: none;
+  cursor: pointer;
+}
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: #e6e9ef;
+  border: 1px solid #181a1e;
+  cursor: pointer;
+  transition: background-color 120ms ease, transform 120ms ease;
+}
+input[type="range"].studio-slider::-webkit-slider-thumb:hover {
+  background: #e67e22;
+  transform: scale(1.1);
+}
+input[type="range"].studio-slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: #e6e9ef;
+  border: 1px solid #181a1e;
+  cursor: pointer;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

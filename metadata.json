@@ -1,0 +1,6 @@
+{
+  "name": "BlendCraft Studio",
+  "description": "Professional 3D model viewer, material & UV inspector, armature posing tool, and multi-format converter with Blender .blend compatibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

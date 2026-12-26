@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "BlendCraft Studio",
+  "short_name": "BlendCraft",
+  "description": "Professional 3D model viewer, material & UV inspector, armature posing tool, and multi-format converter with Blender .blend compatibility.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#191c22",
+  "background_color": "#191c22",
+  "categories": ["graphics", "design", "utilities", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
